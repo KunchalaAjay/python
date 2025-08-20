@@ -1,0 +1,10 @@
+write a program to simulate the goal_based agent to program the action
+
+
+def goal_based_agent(current_status,goal)
+	if current_status==goal
+     return"Your car is cleaned"
+	else
+	  return "complete your goal"
+current_situation = input
+
